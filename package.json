@@ -1,0 +1,9 @@
+{
+  "name": "ai-vibe-community",
+  "version": "1.0.0",
+  "private": true,
+  "description": "面向教学的 AI 学习社区（Agent 协作版）",
+  "scripts": {
+    "dev": "python -m http.server 8765"
+  }
+}
